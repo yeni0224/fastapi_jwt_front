@@ -53,7 +53,7 @@ const ChatApp = () => {
         body:JSON.stringify({sender:username, content:messages}),
       });
       const data = await response.json();
-      alert("저장 완료 ", data.messages);
+      alert("저장 완료");
     }catch(err){console.log("메세지 저장 실패:",err)};
   };
  
